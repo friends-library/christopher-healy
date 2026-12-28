@@ -90,7 +90,7 @@ before they are called from works to rewards.
 '''
 
 +++[+++While Christopher Healy was out on this visit, the following letter from Benjamin W. Ladd,
-was received by his wife:--
+was received by his wife:--]
 
 [.embedded-content-document.letter]
 --
@@ -219,7 +219,7 @@ but thou knocked them stone dead,
 and the meeting afterwards got on comfortably,`" or words to this effect.
 Christopher added, that he was never better paid for a visit than he was for that.
 What an instructive lesson, to attend to manifested duty, in simple obedience,
-and leave results.`"
+and leave results.
 ____
 
 [.offset]
